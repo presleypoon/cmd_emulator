@@ -1,6 +1,6 @@
 # CMD Emulator
 
-Because of how I laid it out, click [here](presleypoon.github.io/cmd_emulator/frontend) for the actual page, sorry for the inconvenience.
+Because of how I laid it out, click [here](frontend) for the actual page, sorry for the inconvenience.
 
 ## Disclamer
 
