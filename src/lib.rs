@@ -53,11 +53,11 @@ impl CmdState {
 		CmdState {
 			dir: "".to_string(),
 			command: "".to_string(),
-			history: "CMD Emulator [Version 0.3.0rs]\n\
+			history: "CMD Emulator [Version 0.3.1rs]\n\
 				(c) Presley Poon. All rights reserved.\n\
 				If this is an old version, ctrl + f5 (or cmd + shift + r) it\n\
 				\n\
-				This should run exactly like v0.3.0 (JS) but we're using Rust (via WASM) now, the rs tag will be remove along with this line in the next update
+				This should run exactly like v0.3.0 (JS) but we're using Rust (via WASM) now, the rs tag will be remove along with this line in the next update (and I lied, I just notice index.html is not where the page can recognised so I updated README.md and also this, with Cargo.toml)
 				\n\
 				C:\\"
 				.to_string(),
