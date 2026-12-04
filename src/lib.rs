@@ -53,7 +53,7 @@ impl CmdState {
 		CmdState {
 			dir: "".to_string(),
 			command: "".to_string(),
-			history: "CMD Emulator [Version 0.3.1rs]\n\
+			history: "CMD Emulator [Version 0.3.2rs]\n\
 				(c) Presley Poon. All rights reserved.\n\
 				If this is an old version, ctrl + f5 (or cmd + shift + r) it\n\
 				\n\
