@@ -61,10 +61,10 @@ function __wbg_get_imports() {
         __wbg___wbindgen_throw_4c88d8bf264fd984: function(arg0, arg1) {
             throw new Error(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_log_809dd7100507b031: function(arg0, arg1) {
+        __wbg_log_44f3268621fd3235: function(arg0, arg1) {
             console.log(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_update_3e036c3ac6f25a5f: function(arg0, arg1, arg2, arg3) {
+        __wbg_update_d4ea01cdf24f84a8: function(arg0, arg1, arg2, arg3) {
             update(getStringFromWasm0(arg0, arg1), getStringFromWasm0(arg2, arg3));
         },
         __wbindgen_init_externref_table: function() {

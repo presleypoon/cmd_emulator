@@ -1,7 +1,7 @@
 {
   "name": "cmd_emulator",
   "type": "module",
-  "version": "0.3.0",
+  "version": "0.3.2",
   "files": [
     "cmd_emulator_bg.wasm",
     "cmd_emulator.js",
